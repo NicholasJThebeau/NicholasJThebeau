@@ -4,7 +4,7 @@
 Currently taking CSC-134 and getting ready to learn C++!
 
 ## My Foo (special interest) 🎯
-I do Game Development, and have worked with two companies through that!
+My passion lies in game development, where I’ve had the opportunity to collaborate with two companies and contribute to exciting projects!
 ## Currently Learning
 - C++
 
